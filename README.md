@@ -1,6 +1,8 @@
 # token-radar-actions-20261212
 
-[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![make.fun](https://make.fun/badge/token-radar-01/rma-wav/token-radar-actions-20261212/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/rma-wav/token-radar-actions-20261212/reward.svg)](https://make.fun/bounty/token-radar-01)
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
 
 **Farm ten. Watch the rest.** A decision-first token launch radar: the ten
 actions worth taking this week, what each token would plausibly be worth, and
