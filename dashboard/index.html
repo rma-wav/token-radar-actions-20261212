@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch Radar: the 10 actions this week, and how far to trust them</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Token launch radar &middot; sealed DefiLlama snapshot</p>
+    <h1 id="headline">Farm ten. Watch the rest.</h1>
+    <p class="lede" id="lede"></p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+<main class="wrap">
+  <section aria-labelledby="actions-h">
+    <div class="sec-head">
+      <h2 id="actions-h">This week: the 10 actions, in order</h2>
+      <p>Ranked by action score, not by value alone. A protocol can be valuable
+      and still be a bad farm this week; the verdict says which.</p>
+    </div>
+    <div id="actions"></div>
+  </section>
+
+  <section aria-labelledby="model-h" class="panel">
+    <div class="sec-head">
+      <h2 id="model-h">How far to trust the numbers</h2>
+      <p id="model-lede"></p>
+    </div>
+    <div id="model"></div>
+  </section>
+
+  <section aria-labelledby="alerts-h" class="panel">
+    <div class="sec-head">
+      <h2 id="alerts-h">Alerts: where the radar says slow down</h2>
+      <p>Counts across the whole eligible board. Every flag also appears on the
+      protocol&rsquo;s own row and detail view.</p>
+    </div>
+    <div id="alerts" class="alert-grid"></div>
+  </section>
+
+  <section aria-labelledby="board-h">
+    <div class="sec-head">
+      <h2 id="board-h">The full board</h2>
+      <p id="board-lede"></p>
+    </div>
+    <div class="controls">
+      <label>Search <input id="q" type="search" placeholder="name, category, chain"></label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="">All verdicts</option>
+          <option>Start now</option><option>Probe small</option><option>Watch only</option>
+        </select>
+      </label>
+      <label>Category <select id="category"><option value="">All categories</option></select></label>
+      <label class="check"><input id="watchlist-only" type="checkbox"> Watchlist only</label>
+      <label>Sort
+        <select id="sort">
+          <option value="rank">Value rank</option>
+          <option value="action">Action score</option>
+          <option value="tvl">TVL</option>
+          <option value="change">7-day change</option>
+        </select>
+      </label>
+      <span id="count" class="count"></span>
+    </div>
+    <div class="table-scroll">
+      <table id="board">
+        <thead><tr>
+          <th>Rank</th><th>Protocol</th><th>Verdict</th><th class="num">Action</th>
+          <th class="num">Implied value (range)</th><th class="num">TVL</th>
+          <th class="num">7d</th><th>Flags</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer id="foot"></footer>
+</main>
+<div id="drawer" class="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <button id="drawer-close" aria-label="Close detail">&times;</button>
+  <div id="drawer-body"></div>
+</div>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
